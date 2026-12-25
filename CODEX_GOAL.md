@@ -31,7 +31,7 @@ Deliverables:
 - out/assignment1.pdf — one valid PDF, Q1 followed by exactly four Q2 slides.
 - out/verify.md — source URLs, rule/component traceability, assumptions, market arithmetic, limitations, and a human verification checklist.
 
-Preserve any valid PDF if a later iteration fails. Verify page/slide order, readability, and PDF integrity before declaring completion. Commit meaningful milestones. Stop when the outputs are evidence-backed and verified, or when blocked by missing evidence/access; explain precisely what is blocked and what evidence is needed.
+Preserve any valid PDF if a later iteration fails. Verify page/slide order, readability, and PDF integrity before declaring completion. Commit meaningful milestones. After the outputs appear complete, perform a separate adversarial audit from a clean reread. Reopen and verify the assignment, official rules, current-car evidence, sources, Q1, all four Q2 slides, PDF rendering, and verify.md. Independently recalculate market sizing and unit economics. Fix issues, commit, and repeat the audit until it passes or a real evidence/access blocker remains. Completion is a handoff, not final acceptance: report commit SHA, exact artifact links, audit findings and unresolved risks, then wait for the user's requested second inspection by ChatGPT in this conversation. Do not claim ChatGPT has reviewed the artifacts. If blocked, explain precisely what is missing and what evidence is needed.
 ```
 
 ## Before starting
