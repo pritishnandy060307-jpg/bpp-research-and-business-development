@@ -29,3 +29,12 @@ All market, regulatory, sales, technical-performance, valuation, and investor-re
 - Obtain the linked FSG BPP presentation examples.
 - Reconcile the NeuroGrip and TremorGlove financial assumptions before treating them as one model.
 - Validate the WheelChAIR market sizing, RaaS economics, safety case, and cited deployments.
+
+| SRC-006 | BPP Combined - Tanish.pptx | PowerPoint, 19 slides | Reviewed; image-led slides partly text-inaccessible | [FS-Grid review](02_reference_materials/SRC-006_BPP_Combined_Tanish_FS-Grid.md) |
+| SRC-007 | BPP Template.pptx | PowerPoint, 7 slides | Reviewed | [BPP template instructions](02_reference_materials/SRC-007_BPP_Template_and_Instructions.md) |
+| SRC-008 | Enhancing Port Logistics with Autonomous Technology.pptx | PowerPoint, 6 slides | Reviewed | [Autonomous port logistics](02_reference_materials/SRC-008_Autonomous_Port_Logistics_BPP.md) |
+| SRC-009 | EquiDrive - Arnav.pptx | PowerPoint, 5 slides | Reviewed | [EquiDrive adaptive truck control](02_reference_materials/SRC-009_EquiDrive_Adaptive_Truck_Control.md) |
+| SRC-010 | NEUROGRIP.pdf | PDF, 9 pages | Reviewed | [Expanded NeuroGrip BPP](02_reference_materials/SRC-010_NEUROGRIP_Expanded_BPP.md) |
+| SRC-011 | Rujula.pdf | PDF, 8 pages | Reviewed | [AeroForge noise barriers](02_reference_materials/SRC-011_AeroForge_Aerodynamic_PV_Noise_Barriers.md) |
+| SRC-012 | Shibam.pptx | PowerPoint, 9 slides | Reviewed | [QuarryHaul autonomous mining](02_reference_materials/SRC-012_QuarryHaul_Autonomous_Mining.md) |
+| SRC-013 | ThermoRide_Updated_v2.pptx | PowerPoint, 8 slides | Reviewed | [ThermoRide battery thermal management](02_reference_materials/SRC-013_ThermoRide_EV_Battery_Thermal_Management.md) |
