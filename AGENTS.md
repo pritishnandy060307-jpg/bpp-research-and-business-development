@@ -42,3 +42,11 @@ These instructions apply to all work in this repository.
 - Do not pad work to consume a time allowance. Stop when deliverables are verifiably complete or when a critical evidence/access blocker prevents honest completion.
 - Do not claim that a task, test, export, or commit succeeded unless the tool output verifies it.
 - Before any final submission, report what is complete, what remains uncertain, and what the user must personally verify.
+
+
+## Mandatory post-completion independent review handoff
+- Do not treat Codex's own declaration of completion as final approval or submission-ready sign-off.
+- Once the deliverables appear complete, perform a separate adversarial audit pass from a clean reread: reopen the assignment, rulebook, current-car evidence, all cited sources, Q1, each of the four Q2 slides, the PDF, and verify.md. Check every hard gate and every material claim against its source. Recalculate market sizing and unit economics independently; inspect the rendered PDF page-by-page for content, legibility, and exact structure.
+- Fix every issue found, update the verification report and STATE, commit the corrections, then repeat the audit. If a claim cannot be verified, downgrade/remove it or mark the deliverable blocked; never conceal the gap.
+- After the final Codex audit passes (or a blocker is reached), stop and provide a concise handoff with commit SHA, exact file links, audit findings, unresolved risks, and the precise files/sections that need external review. Do not claim that ChatGPT has independently reviewed the result.
+- The user explicitly requires a second inspection by ChatGPT after Codex completes. Therefore, completion is a handoff point, not final acceptance: preserve all artifacts and wait for the user to return to this conversation so ChatGPT can inspect the actual committed files and PDF before the work is treated as approved.
