@@ -46,5 +46,8 @@ No concept passes unless BOTH (a) exact current-car use is evidenced and (b) eli
 - Initialized this state file.
 - No ideation, market research, concept selection, slide production, or 12-hour execution has been started in this preparation pass.
 
+## Mandatory post-run inspection
+Codex must conduct a separate adversarial audit after its first complete draft, fix issues, and repeat the audit until it passes or a genuine evidence/access blocker remains. It must then hand off the committed artifacts and wait for ChatGPT to inspect the actual files in this conversation. Codex's self-review is not final acceptance.
+
 ## Next action
 Wait for explicit user approval before starting the 12-hour Codex Goal run. Before approval, the user should ensure the official rulebook and authoritative current-car component inventory are available in the repo. If they are not, Codex must identify the blocker rather than manufacture evidence.
